@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "报价网站",
+    "description": "一个功能完整的报价管理系统，支持产品管理、报价生成、客户管理和历史记录查询等功能。",
+    "techStack": ["React", "Node.js", "Express", "MongoDB"],
+    "features": [
+      "产品信息管理和分类",
+      "智能报价计算",
+      "客户信息管理",
+      "报价单生成和导出",
+      "历史报价记录查询"
+    ],
+    "challenges": [
+      "实现了复杂的报价计算逻辑",
+      "优化了大数据量下的查询性能",
+      "设计了用户友好的操作界面"
+    ],
+    "image": "/images/project1.jpg",
+    "demoUrl": "#",
+    "githubUrl": "#"
+  },
+  {
+    "id": 2,
+    "title": "信息收集网站",
+    "description": "一个高效的信息收集平台，支持自定义表单设计、数据统计分析和可视化展示。",
+    "techStack": ["React", "Vite", "Firebase", "Chart.js"],
+    "features": [
+      "拖拽式表单设计器",
+      "多类型数据收集",
+      "实时数据统计",
+      "数据可视化图表",
+      "数据导出功能"
+    ],
+    "challenges": [
+      "开发了灵活的表单设计器",
+      "实现了实时数据同步",
+      "集成了多种图表类型"
+    ],
+    "image": "/images/project2.jpg",
+    "demoUrl": "#",
+    "githubUrl": "#"
+  },
+  {
+    "id": 3,
+    "title": "帮写小说网站",
+    "description": "基于AI的智能写作助手，提供故事生成、角色创建、情节建议等功能，帮助作者提升创作效率。",
+    "techStack": ["React", "OpenAI API", "Node.js", "PostgreSQL"],
+    "features": [
+      "AI故事生成",
+      "角色档案管理",
+      "情节线规划",
+      "章节自动续写",
+      "写作进度追踪"
+    ],
+    "challenges": [
+      "集成了OpenAI API进行内容生成",
+      "设计了复杂的角色关系系统",
+      "优化了长文本处理性能"
+    ],
+    "image": "/images/project3.jpg",
+    "demoUrl": "#",
+    "githubUrl": "#"
+  }
+]

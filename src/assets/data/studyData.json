@@ -1,0 +1,134 @@
+{
+  "aiProgramming": {
+    "title": "AI编程学习历程",
+    "timeline": [
+      {
+        "date": "2024-01",
+        "title": "AI编程入门",
+        "description": "开始学习AI辅助编程的基础概念，了解主流AI编程工具的使用方法。",
+        "skills": ["Prompt Engineering", "AI代码生成", "代码审查"]
+      },
+      {
+        "date": "2024-02",
+        "title": "深入AI工具应用",
+        "description": "深入学习各类AI编程工具，包括GitHub Copilot、ChatGPT等，提升开发效率。",
+        "skills": ["GitHub Copilot", "ChatGPT API", "代码优化"]
+      },
+      {
+        "date": "2024-03",
+        "title": "AI驱动的项目开发",
+        "description": "将AI编程技术应用到实际项目中，开发报价网站、信息收集网站等项目。",
+        "skills": ["项目架构设计", "AI辅助调试", "自动化测试"]
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "category": "Prompt Engineering",
+        "points": [
+          "有效的提示词设计原则",
+          "上下文管理技巧",
+          "迭代优化方法"
+        ]
+      },
+      {
+        "category": "AI工具集成",
+        "points": [
+          "GitHub Copilot深度应用",
+          "OpenAI API调用",
+          "AI辅助代码审查"
+        ]
+      },
+      {
+        "category": "最佳实践",
+        "points": [
+          "AI与人工协作模式",
+          "代码质量保证",
+          "安全性考虑"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "name": "OpenAI官方文档",
+        "url": "https://platform.openai.com/docs"
+      },
+      {
+        "name": "GitHub Copilot指南",
+        "url": "https://docs.github.com/en/copilot"
+      }
+    ]
+  },
+  "deployment": {
+    "title": "部署流程学习",
+    "timeline": [
+      {
+        "date": "2024-01",
+        "title": "基础部署概念",
+        "description": "学习Web应用部署的基础知识，了解服务器、域名、SSL等概念。",
+        "skills": ["服务器配置", "域名管理", "SSL证书"]
+      },
+      {
+        "date": "2024-02",
+        "title": "云平台部署",
+        "description": "学习使用云平台进行应用部署，包括Vercel、Netlify等现代化部署方案。",
+        "skills": ["Vercel", "Netlify", "CI/CD"]
+      },
+      {
+        "date": "2024-03",
+        "title": "完整部署流程",
+        "description": "掌握从前端构建到后端部署的完整流程，实现项目的自动化部署。",
+        "skills": ["自动化部署", "监控告警", "性能优化"]
+      }
+    ],
+    "knowledgePoints": [
+      {
+        "category": "部署平台",
+        "points": [
+          "Vercel部署流程",
+          "Netlify配置",
+          "Docker容器化"
+        ]
+      },
+      {
+        "category": "CI/CD",
+        "points": [
+          "GitHub Actions",
+          "自动化测试",
+          "持续集成流程"
+        ]
+      },
+      {
+        "category": "运维监控",
+        "points": [
+          "应用监控",
+          "日志管理",
+          "性能优化"
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "name": "Vercel文档",
+        "url": "https://vercel.com/docs"
+      },
+      {
+        "name": "Netlify文档",
+        "url": "https://docs.netlify.com/"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "title": "AI编程的价值",
+      "content": "AI编程工具大大提升了开发效率，但仍需要开发者具备扎实的基础知识和判断能力。AI是辅助工具，不能完全替代人类的思考。"
+    },
+    {
+      "title": "部署的重要性",
+      "content": "好的应用需要良好的部署方案。现代化的部署平台让部署变得简单，但理解背后的原理对于解决问题至关重要。"
+    },
+    {
+      "title": "持续学习",
+      "content": "技术发展迅速，保持持续学习的态度非常重要。AI编程和部署技术都在不断演进，需要与时俱进。"
+    }
+  ]
+}
